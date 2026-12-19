@@ -1,504 +1,214 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title> Simanta | Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCTV Guy | CCTV, IT support and home repair services in Guwahati</title>
+<meta name="description" content="CCTV, networking, access control, AC, plumbing, electrical and appliance repair in Guwahati. Book a free site visit or consult over phone.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"CCTV Guy","telephone":"+919127210091","email":"alltechservice000@gmail.com","url":"https://cctvguy.in","address":{"@type":"PostalAddress","addressLocality":"Guwahati","addressRegion":"Assam","addressCountry":"IN"},"description":"CCTV installation, networking, access control systems, AC, plumbing, electrical and appliance services in Guwahati."}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f7f9;--ink:#12233d;--muted:#4f5d73;--line:#d9dee6;--amber:#f2a900;--amber-d:#c98a00;--screen:#0f1a2b;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Source Sans 3",system-ui,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:26px;text-decoration:none}
+.logo span{color:var(--amber-d)}
+nav{display:flex;align-items:center;gap:22px}
+nav a{text-decoration:none;font-weight:600}
+nav a.btn{padding:9px 16px}
+.btn{display:inline-block;background:var(--amber);color:#1b1400;font-weight:600;text-decoration:none;padding:14px 24px;border-radius:6px;border:2px solid var(--amber);cursor:pointer;font-size:17px;font-family:inherit}
+.btn:hover{background:var(--amber-d);border-color:var(--amber-d)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.alt:hover{background:var(--ink);color:var(--white)}
+.hero{padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:68px;font-weight:700}
+.hero p{font-size:20px;color:var(--muted);max-width:30em;margin:18px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.feed{background:var(--screen);border-radius:8px;aspect-ratio:4/3;position:relative;overflow:hidden;color:#e8eef7;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:40px 40px}
+.feed i{position:absolute;width:28px;height:28px;border:3px solid var(--amber)}
+.feed i:nth-child(1){top:14px;left:14px;border-right:0;border-bottom:0}
+.feed i:nth-child(2){top:14px;right:14px;border-left:0;border-bottom:0}
+.feed i:nth-child(3){bottom:14px;left:14px;border-right:0;border-top:0}
+.feed i:nth-child(4){bottom:14px;right:14px;border-left:0;border-top:0}
+.feed .tl{position:absolute;top:24px;left:52px}
+.feed .rec{position:absolute;top:24px;right:52px;display:flex;align-items:center;gap:8px}
+.feed .rec b{width:11px;height:11px;border-radius:50%;background:#e5484d;animation:blink 1.4s steps(2) infinite}
+.feed .bl{position:absolute;bottom:24px;left:52px}
+.feed .mid{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:600;letter-spacing:.02em;padding:0 60px}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.feed .rec b{animation:none}html{scroll-behavior:auto}}
+section{padding:64px 0}
+section.white{background:var(--white);border-block:1px solid var(--line)}
+h2{font-size:44px;font-weight:700;margin-bottom:12px}
+.lead{color:var(--muted);max-width:36em;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.grid div{border-left:4px solid var(--amber);padding:4px 0 4px 18px}
+.grid h3{font-size:28px;margin-bottom:6px}
+.grid p{margin:0;color:var(--muted)}
+.grp{font-size:30px;margin:40px 0 16px}
+.grp:first-of-type{margin-top:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;border-top:2px solid var(--ink);padding-top:14px}
+.steps li::before{content:counter(s);font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:40px;color:var(--amber-d);display:block;line-height:1}
+.steps h3{font-size:28px;margin:6px 0}
+.steps p{margin:0;color:var(--muted)}
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.options{display:grid;gap:14px;margin-top:8px}
+form{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:26px}
+label{display:block;font-weight:600;margin-bottom:14px}
+input,select{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;border:1px solid #aab4c3;border-radius:6px;background:var(--white);color:var(--ink)}
+form .btn{width:100%;margin-top:6px}
+.note{font-size:15px;color:var(--muted);margin:12px 0 0}
+footer{background:var(--ink);color:#dbe3ef;padding:36px 0;font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{color:#fff}
+@media (max-width:820px){
+.hero .wrap,.book{grid-template-columns:1fr}
+.hero h1{font-size:52px}
+h2{font-size:38px}
+.grid,.steps{grid-template-columns:1fr}
+nav a:not(.btn){display:none}
+}
+</style>
 </head>
-
 <body>
-
-    <!--=========================
-            HEADER
-    ==========================-->
-
-    <header class="header">
-
-        <a href="#" class="logo">
-            SP
-        </a>
-
-        <nav class="navbar">
-
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#experience">Experience</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-
-        </nav>
-
-        <a href="#contact" class="nav-btn">
-            Hire Me
-        </a>
-
-    </header>
-
-
-
-    <!--=========================
-            HERO
-    ==========================-->
-
-    <section id="home" class="hero">
-
-        <div class="hero-content">
-
-            <p class="hero-tag">
-                👋 Hello, I'm
-            </p>
-
-            <h1>
-
-                
-                <span>Simanta</span>
-
-            </h1>
-
-            <h2>
-
-                IT Operations &
-                Technical Support Executive
-
-            </h2>
-
-            <p class="hero-description">
-
-                Helping businesses streamline IT operations through
-                Networking, CCTV Surveillance, Technical Support,
-                Office Administration and Modern Web Solutions.
-
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#contact" class="btn-primary">
-
-                    Hire Me
-
-                </a>
-
-                <a href="assets/resume.pdf"
-                   class="btn-secondary"
-                   target="_blank">
-
-                    Download Resume
-
-                </a>
-
-            </div>
-
-        </div>
-
-
-
-        <!--=========================
-                HERO IMAGE
-        ==========================-->
-
-        <div class="hero-image">
-
-            <div class="image-glow"></div>
-
-            <!-- Replace later with your AI portrait -->
-
-            <img
-                src="assets/images/profile.png"
-                alt="Simanta">
-
-        </div>
-
-    </section>
-
-
-
-    <!--=========================
-            HERO STATS
-    ==========================-->
-
-    <section class="hero-stats">
-
-        <div class="stat-card">
-
-            <h3 class="counter"
-                data-target="6">
-
-                0
-
-            </h3>
-
-            <p>
-
-                Years Experience
-
-            </p>
-
-        </div>
-
-
-
-        <div class="stat-card">
-
-            <h3 class="counter"
-                data-target="700">
-
-                0
-
-            </h3>
-
-            <p>
-
-                Clients Supported
-
-            </p>
-
-        </div>
-
-
-
-        <div class="stat-card">
-
-            <h3 class="counter"
-                data-target="15">
-
-                0
-
-            </h3>
-
-            <p>
-
-                Engineers Managed
-
-            </p>
-
-        </div>
-
-
-
-        <div class="stat-card">
-
-            <h3 class="counter"
-                data-target="50">
-
-                0
-
-            </h3>
-
-            <p>
-
-                Projects Completed
-
-            </p>
-
-        </div>
-
-    </section>
-
-        <!--=========================
-            ABOUT
-    ==========================-->
-
-    <section id="about" class="about">
-
-        <div class="section-title">
-
-            <p>Get To Know Me</p>
-
-            <h2>About Me</h2>
-
-        </div>
-
-        <div class="about-container">
-
-            <div class="about-left">
-
-                <h3>
-                    Passionate about Technology & Business Operations
-                </h3>
-
-                <p>
-
-                    I started my career as a CCTV technician and gradually
-                    grew into managing IT operations, office administration,
-                    client communication, quotations, vendor coordination,
-                    networking, and technical support.
-
-                </p>
-
-                <p>
-
-                    Today, I help businesses build secure, reliable, and
-                    efficient IT infrastructure while ensuring smooth daily
-                    operations.
-
-                </p>
-
-            </div>
-
-            <div class="about-right">
-
-                <div class="info-card">
-
-                    <span>Name</span>
-
-                    <h4>Simanta</h4>
-
-                </div>
-
-                <div class="info-card">
-
-                    <span>Email</span>
-
-                    <h4>alltechservice000@email.com</h4>
-
-                </div>
-
-                <div class="info-card">
-
-                    <span>Location</span>
-
-                    <h4>Guwahati, Assam</h4>
-
-                </div>
-
-                <div class="info-card">
-
-                    <span>Experience</span>
-
-                    <h4>6+ Years</h4>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!--=========================
-            SKILLS
-    ==========================-->
-
-    <section id="skills" class="skills">
-
-        <div class="section-title">
-
-            <p>My Expertise</p>
-
-            <h2>Skills</h2>
-
-        </div>
-
-        <div class="skills-grid">
-
-            <div class="skill-card">Networking</div>
-
-            <div class="skill-card">CCTV Systems</div>
-
-            <div class="skill-card">Technical Support</div>
-
-            <div class="skill-card">Office Administration</div>
-
-            <div class="skill-card">Remote Support</div>
-
-            <div class="skill-card">Google Business</div>
-
-            <div class="skill-card">Website Development</div>
-
-            <div class="skill-card">Microsoft Office</div>
-            
-            <div class="skill-card">Windows & MAC OS</div>
-
-        </div>
-
-    </section>
-
-
-
-    <!--=========================
-            EXPERIENCE
-    ==========================-->
-
-    <section id="experience" class="experience">
-
-        <div class="section-title">
-
-            <p>Career Journey</p>
-
-            <h2>Experience</h2>
-
-        </div>
-
-        <div class="timeline">
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <h3>
-                        Bussiness Operations & IT Head
-                    </h3>
-
-                    <h4>
-                        
-                    <span>
-                        2018 - Present
-                    </span>
-
-                    <p>
-
-                        Managing office operations, networking,
-                        CCTV solutions, customer support,
-                        quotations, billing, inventory,
-                        vendor coordination and a team of field engineers.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!--=========================
-            PROJECTS
-    ==========================-->
-
-    <section id="projects" class="projects">
-
-        <div class="section-title">
-
-            <p>Featured Work</p>
-
-            <h2>Projects</h2>
-
-        </div>
-
-        <div class="projects-grid">
-
-            <div class="project-card">
-
-                <h3>CCTV Installation</h3>
-
-                <p>
-                    Complete surveillance system installation and maintenance.
-                </p>
-
-            </div>
-
-            <div class="project-card">
-
-                <h3>Office Network Setup</h3>
-
-                <p>
-                    LAN, Wi-Fi, routers, switches and structured cabling.
-                </p>
-
-            </div>
-
-            <div class="project-card">
-
-                <h3>Attendance System</h3>
-
-                <p>
-                    Biometric installation and employee attendance management.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!--=========================
-            CONTACT
-    ==========================-->
-
-    <section id="contact" class="contact">
-
-        <div class="section-title">
-
-            <p>Let's Work Together</p>
-
-            <h2>Contact Me</h2>
-
-        </div>
-
-        <div class="contact-box">
-
-            <h3>
-                Have a Project in Mind?
-            </h3>
-
-            <p>
-
-                Feel free to reach out for IT support,
-                networking, CCTV solutions or office
-                management consulting.
-
-            </p>
-
-            <div class="contact-links">
-
-                <a href="#">
-                    📧 alltechservice000@gmail.com
-                </a>
-
-                <a href="#">
-                    💼 LinkedIn
-                </a>
-
-                <a href="#">
-                    💻 GitHub
-                </a>
-
-                <a href="#">
-                    📱 9127210091
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!--=========================
-            FOOTER
-    ==========================-->
-
-    <footer>
-
-        <p>
-
-            © 2026 Simanta.
-            All Rights Reserved.
-
-        </p>
-
-    </footer>
-
-
-
-    <script src="script.js"></script>
-
+<header>
+<div class="wrap bar">
+<a class="logo" href="#top">CCTV<span>Guy</span></a>
+<nav>
+<a href="#services">Services</a>
+<a href="#how">How it works</a>
+<a href="#book">Book a visit</a>
+<a class="btn" href="tel:+919127210091">Call now</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero">
+<div class="wrap">
+<div>
+<h1>CCTV, IT and home repair experts in Guwahati</h1>
+<p>Cameras, networks, air conditioners, plumbing, electrical work and appliance repair for your home, shop or office. We bring 6 years in CCTV and IT, plus technicians with 8 to 12+ years in repairs. Get advice first, then a clear quote.</p>
+<div class="cta">
+<a class="btn" href="#book">Book a free site visit</a>
+<a class="btn alt" href="tel:+919127210091">Consult over phone</a>
+</div>
+</div>
+<div class="feed" role="img" aria-label="Illustration of a CCTV monitor screen">
+<i></i><i></i><i></i><i></i>
+<div class="tl" id="clock">CAM 01</div>
+<div class="rec"><b></b>REC</div>
+<div class="mid">Is your property covered?</div>
+<div class="bl">GUWAHATI, ASSAM</div>
+</div>
+</div>
+</div>
+
+<section class="white" id="services">
+<div class="wrap">
+<h2>What we do</h2>
+<p class="lead">Our CCTV and IT work is done by our own small team. Home repairs are done by experienced plumbers, AC technicians and electricians. One call covers all of it.</p>
+<h3 class="grp">CCTV, networking and IT</h3>
+<div class="grid">
+<div><h3>CCTV installation and maintenance</h3><p>Camera selection, fitting, cabling, recording setup and phone viewing. We also service existing systems.</p></div>
+<div><h3>Office network setup</h3><p>LAN, Wi-Fi, routers, switches and structured cabling for offices and shops.</p></div>
+<div><h3>Biometric attendance</h3><p>Fingerprint and face attendance machines installed and set up for your staff.</p></div>
+<div><h3>Access control systems</h3><p>Boom barriers, flap barriers and turnstiles for gates, offices, societies and parking areas.</p></div>
+</div>
+<h3 class="grp">Home and office repairs</h3>
+<div class="grid">
+<div><h3>Air conditioners</h3><p>New AC installation, servicing and repair by a technician with over 8 years of experience.</p></div>
+<div><h3>Plumbing</h3><p>New fittings and repairs for pipes, taps and bathrooms.</p></div>
+<div><h3>Electrical work</h3><p>Wiring, fittings and fault finding by an electrician with over 12 years of experience.</p></div>
+<div><h3>Household appliances</h3><p>Repair, new installation, and taking away your old appliances.</p></div>
+</div>
+</div>
+</section>
+
+<section id="how">
+<div class="wrap">
+<h2>How it works</h2>
+<p class="lead">You pay nothing until you have seen the plan and the price.</p>
+<ol class="steps">
+<li><h3>Call or book</h3><p>Tell us what you need: cameras, IT help or a repair.</p></li>
+<li><h3>Free site visit and quote</h3><p>We look at the job on site and give you a clear quote.</p></li>
+<li><h3>Work done and support</h3><p>We do the job, show you how it works, and stay available if you need us again.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="white" id="book">
+<div class="wrap book">
+<div>
+<h2>Book a free site visit</h2>
+<p class="lead">Fill in the form and it opens WhatsApp with your details ready to send. Prefer to talk? Call us directly.</p>
+<div class="options">
+<a class="btn" href="tel:+919127210091">Consult over phone: 91272 10091</a>
+<a class="btn alt" href="https://wa.me/919127210091?text=Hi%2C%20I%20want%20to%20consult%20a%20CCTV%20expert.">Chat on WhatsApp</a>
+</div>
+</div>
+<form id="f">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Phone number<input name="phone" type="tel" required autocomplete="tel"></label>
+<label>Area in Guwahati<input name="area" required placeholder="e.g. Beltola, Ganeshguri"></label>
+<label>Service needed
+<select name="service">
+<option>CCTV</option>
+<option>Networking or IT support</option>
+<option>Biometric attendance</option>
+<option>Boom barrier, flap barrier or turnstile</option>
+<option>Air conditioner</option>
+<option>Plumbing</option>
+<option>Electrical work</option>
+<option>Appliance repair or removal</option>
+<option>Other</option>
+</select>
+</label>
+<label>Best time for the visit<input name="time" placeholder="e.g. Tomorrow after 4 pm"></label>
+<button class="btn" type="submit">Book free visit on WhatsApp</button>
+<p class="note">Your details are sent only when you press send in WhatsApp.</p>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div>CCTV Guy, Guwahati, Assam<br>&copy; 2026 CCTV Guy. All rights reserved.</div>
+<div><a href="tel:+919127210091">91272 10091</a><br><a href="mailto:alltechservice000@gmail.com">alltechservice000@gmail.com</a></div>
+</div>
+</footer>
+
+<script>
+(function(){
+var c=document.getElementById('clock');
+function t(){var d=new Date();c.textContent='CAM 01  '+d.toLocaleDateString('en-GB')+'  '+d.toLocaleTimeString('en-GB')}
+t();setInterval(t,1000);
+document.getElementById('f').addEventListener('submit',function(e){
+e.preventDefault();
+var f=new FormData(e.target);
+var m='Hi, I want to book a free site visit.\n'
++'Name: '+f.get('name')+'\n'
++'Phone: '+f.get('phone')+'\n'
++'Area: '+f.get('area')+'\n'
++'Service: '+f.get('service')+'\n'
++'Preferred time: '+(f.get('time')||'Any time');
+window.location.href='https://wa.me/919127210091?text='+encodeURIComponent(m);
+});
+})();
+</script>
 </body>
 </html>
